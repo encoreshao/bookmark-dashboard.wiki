@@ -1,8 +1,8 @@
 # How to create extensions for Chrome
 
-## 1: updates version number
+## 1: update the version number in manifest.json
 
-* manifest.json - update latest version
+* manifest.json - Increase version number
 
 ## 2: generate release zip
 
